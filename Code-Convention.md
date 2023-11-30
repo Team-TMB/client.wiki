@@ -88,3 +88,5 @@ export default Component;
 ---
 ## 기타
 - 위 내용 외에 협의하지 못한 convention은 협의 하에 추가한다.
+- 개발이 끝났을 경우, 불필요한 변수나 기타 함수들은 master 브랜치에 merge한다.
+- 코드 중에 수정사항의 경우를 제외하고 push하기 전에 주석처리를 빼고 push를 한다.
