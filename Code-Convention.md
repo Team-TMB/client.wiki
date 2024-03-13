@@ -81,10 +81,10 @@ function Component({}: ComponentProps) {
 export default Component;
 ```
 ---
-## SCSS(module)
-- [컴포넌트 파일명].module.scss로 작성한다.
+## SCSS
+- [컴포넌트 파일명].scss로 작성한다.
 - 해당 컴포넌트가 있는 디렉토리 안에 scss 파일을 작성한다.
-- BEM 방식은 따로 사용하지 않는다.
+- BEM 방식을 따른다.
 ---
 ## 기타
 - 위 내용 외에 협의하지 못한 convention은 협의 하에 추가한다.
